@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhruv Kumar | Portfolio</title>
+
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="index.css" />
+
+  <!-- Google Fonts: Inter for clean, modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <!-- role="navigation" makes it accessible to screen readers -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+
+      <!-- Logo / Brand name -->
+      <a href="#home" class="nav-logo">DK</a>
+
+      <!-- Desktop nav links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"      class="nav-link">Home</a></li>
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#skills"    class="nav-link">Skills</a></li>
+        <li><a href="#projects"  class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact"   class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger button — visible only on mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+    </div>
+  </nav>
+
+
+  <!-- ===================== HOME / HERO SECTION ===================== -->
+  <section id="home" class="section hero-section">
+    <div class="hero-content">
+
+      <!-- Greeting tag line -->
+      <p class="hero-greeting">👋 Hello, I'm</p>
+
+      <!-- Main heading -->
+      <h1 class="hero-name">Dhruv Kumar</h1>
+
+      <!-- Animated role text — JavaScript cycles through roles -->
+      <h2 class="hero-role">
+        <span class="role-static">I'm an </span>
+        <span class="role-dynamic" id="role-dynamic">Aspiring Software Developer</span>
+        <span class="cursor">|</span>
+      </h2>
+
+      <p class="hero-description">
+        A passionate Computer Science student specialising in AI &amp; ML,
+        building things for the web and beyond.
+      </p>
+
+      <!-- Call-to-action buttons -->
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact"  class="btn btn-outline">Get In Touch</a>
+      </div>
+
+      <!-- Scroll-down hint -->
+      <a href="#about" class="scroll-down" aria-label="Scroll down">
+        <span class="scroll-arrow"></span>
+      </a>
+
+    </div>
+
+    <!-- Decorative background blobs -->
+    <div class="hero-blob blob-1" aria-hidden="true"></div>
+    <div class="hero-blob blob-2" aria-hidden="true"></div>
+  </section>
+
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Get to know me a little better</p>
+      </div>
+
+      <div class="about-grid">
+
+        <!-- Profile image placeholder -->
+        <div class="about-image-wrapper">
+          <div class="about-image">
+            <!-- Replace the initials div with an <img> tag once you have a photo -->
+            <div class="profile-initials" aria-label="Profile photo placeholder">DK</div>
+          </div>
+          <!-- Floating badge -->
+          <div class="about-badge">
+            <span class="badge-icon">🎓</span>
+            <span>B.Tech CSE</span>
+          </div>
+        </div>
+
+        <!-- Text content -->
+        <div class="about-text">
+          <h3>Who am I?</h3>
+          <p>
+            I'm <strong>Dhruv Kumar</strong>, an aspiring software developer currently pursuing
+            my B.Tech in Computer Science and Engineering with a specialisation in
+            Artificial Intelligence &amp; Machine Learning (graduating 2028).
+          </p>
+          <p>
+            I love turning ideas into real products through clean code and
+            thoughtful design. Whether it's a web app, a mobile interface, or
+            an ML model, I enjoy the entire process of building and shipping.
+          </p>
+
+          <h3 style="margin-top: 1.5rem;">Career Goals</h3>
+          <p>
+            My goal is to grow into a full-stack developer who also understands
+            the fundamentals of AI. I want to contribute to meaningful projects,
+            keep learning in public, and eventually build products that solve
+            real-world problems.
+          </p>
+
+          <!-- Quick-facts cards -->
+          <div class="about-facts">
+            <div class="fact-card">
+              <span class="fact-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <p>India</p>
+              </div>
+            </div>
+            <div class="fact-card">
+              <span class="fact-icon">🎓</span>
+              <div>
+                <strong>Degree</strong>
+                <p>B.Tech CSE (AI &amp; ML)</p>
+              </div>
+            </div>
+            <div class="fact-card">
+              <span class="fact-icon">💼</span>
+              <div>
+                <strong>Status</strong>
+                <p>Open to Internships</p>
+              </div>
+            </div>
+            <div class="fact-card">
+              <span class="fact-icon">🚀</span>
+              <div>
+                <strong>Focus</strong>
+                <p>Full-Stack + AI/ML</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Download CV button (replace # with real file path when available) -->
+          <a href="#" class="btn btn-primary" style="margin-top:1.5rem;">Download CV</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== SKILLS SECTION ===================== -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+
+      <div class="section-header">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">Technologies I work with</p>
+      </div>
+
+      <!-- Skills are grouped by category -->
+      <div class="skills-grid">
+
+        <!-- Languages -->
+        <div class="skill-category">
+          <h3 class="category-title">Languages</h3>
+          <div class="skill-cards">
+
+            <div class="skill-card">
+              <!-- SVG icons are inline so there's no external dependency -->
+              <div class="skill-icon java-icon">☕</div>
+              <span>Java</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-icon cpp-icon">⚙️</div>
+              <span>C++</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-icon py-icon">🐍</div>
+              <span>Python</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Web / UI -->
+        <div class="skill-category">
+          <h3 class="category-title">Web &amp; UI</h3>
+          <div class="skill-cards">
+
+            <div class="skill-card">
+              <div class="skill-icon html-icon">🌐</div>
+              <span>HTML</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-icon css-icon">🎨</div>
+              <span>CSS</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-icon js-icon">⚡</div>
+              <span>JavaScript</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Mobile -->
+        <div class="skill-category">
+          <h3 class="category-title">Mobile</h3>
+          <div class="skill-cards">
+
+            <div class="skill-card">
+              <div class="skill-icon flutter-icon">📱</div>
+              <span>Flutter</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== PROJECTS SECTION ===================== -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+
+      <div class="section-header">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">Things I've built so far</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- ---- Project Card 1 ---- -->
+        <!-- To add a new project: copy one <article> block and update the content -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-icon">🤖</div>
+            <div class="project-links">
+              <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="GitHub link">
+                <!-- GitHub SVG icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.93 0-1.31.468-2.382 1.236-3.22-.124-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23A11.51 11.51 0 0 1 12 6.803c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.12 3.176.77.838 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222v3.293c0 .322.218.694.825.576C20.565 21.796 24 17.298 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="Live demo link">
+                <!-- External link icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <h3 class="project-title">AI Chat Assistant</h3>
+          <p class="project-desc">
+            A conversational AI chatbot built with Python that uses NLP techniques
+            to understand user queries and provide context-aware responses.
+          </p>
+
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">NLP</span>
+            <span class="tech-tag">Flask</span>
+          </div>
+        </article>
+
+        <!-- ---- Project Card 2 ---- -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-icon">📱</div>
+            <div class="project-links">
+              <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="GitHub link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.93 0-1.31.468-2.382 1.236-3.22-.124-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23A11.51 11.51 0 0 1 12 6.803c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.12 3.176.77.838 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222v3.293c0 .322.218.694.825.576C20.565 21.796 24 17.298 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="Live demo link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <h3 class="project-title">Task Manager App</h3>
+          <p class="project-desc">
+            A cross-platform mobile app built with Flutter that helps users manage
+            daily tasks with reminders, priority labels, and a clean UI.
+          </p>
+
+          <div class="project-tech">
+            <span class="tech-tag">Flutter</span>
+            <span class="tech-tag">Dart</span>
+            <span class="tech-tag">Firebase</span>
+          </div>
+        </article>
+
+        <!-- ---- Project Card 3 ---- -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-icon">🌐</div>
+            <div class="project-links">
+              <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="GitHub link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.93 0-1.31.468-2.382 1.236-3.22-.124-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23A11.51 11.51 0 0 1 12 6.803c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.12 3.176.77.838 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222v3.293c0 .322.218.694.825.576C20.565 21.796 24 17.298 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="Live demo link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <h3 class="project-title">Portfolio Website</h3>
+          <p class="project-desc">
+            This very portfolio — a fully responsive, single-page website built
+            with HTML, CSS and Vanilla JavaScript. No frameworks, just clean code.
+          </p>
+
+          <div class="project-tech">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+        </article>
+
+        <!-- ---- Project Card 4 ---- -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-icon">📊</div>
+            <div class="project-links">
+              <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="GitHub link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.93 0-1.31.468-2.382 1.236-3.22-.124-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23A11.51 11.51 0 0 1 12 6.803c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.12 3.176.77.838 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222v3.293c0 .322.218.694.825.576C20.565 21.796 24 17.298 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="Live demo link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <h3 class="project-title">ML Data Visualiser</h3>
+          <p class="project-desc">
+            A Python tool that loads a dataset, trains a simple ML model,
+            and visualises accuracy curves and confusion matrices interactively.
+          </p>
+
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">scikit-learn</span>
+            <span class="tech-tag">Matplotlib</span>
+          </div>
+        </article>
+
+      </div><!-- /.projects-grid -->
+    </div>
+  </section>
+
+
+  <!-- ===================== EDUCATION SECTION ===================== -->
+  <section id="education" class="section education-section">
+    <div class="container">
+
+      <div class="section-header">
+        <h2 class="section-title">Education</h2>
+        <p class="section-subtitle">My academic background</p>
+      </div>
+
+      <div class="education-timeline">
+
+        <!-- Timeline item -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-year">2024 – 2028</span>
+              <span class="timeline-status ongoing">Ongoing</span>
+            </div>
+            <h3 class="timeline-degree">Bachelor of Technology (B.Tech)</h3>
+            <p class="timeline-branch">Computer Science and Engineering — AI &amp; ML</p>
+            <p class="timeline-college">Your College Name Here</p>
+            <p class="timeline-desc">
+              Coursework includes Data Structures &amp; Algorithms, Machine Learning,
+              Deep Learning, Web Technologies, Database Systems, and Operating Systems.
+            </p>
+          </div>
+        </div>
+
+        <!-- Add more timeline items here (e.g., 12th grade, 10th grade) -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-year">Completed 2024</span>
+              <span class="timeline-status completed">Completed</span>
+            </div>
+            <h3 class="timeline-degree">Higher Secondary (12th Grade)</h3>
+            <p class="timeline-branch">Science — PCM with Computer Science</p>
+            <p class="timeline-college">Your School Name Here</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+
+      <div class="section-header">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">I'd love to hear from you</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact info cards -->
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+          <p>
+            Whether you have a project idea, an internship opportunity, or just
+            want to say hi — my inbox is always open.
+          </p>
+
+          <div class="contact-cards">
+
+            <a href="mailto:your@email.com" class="contact-card">
+              <div class="contact-card-icon">✉️</div>
+              <div>
+                <strong>Email</strong>
+                <!-- Replace with your real email -->
+                <p>your@email.com</p>
+              </div>
+            </a>
+
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener" class="contact-card">
+              <div class="contact-card-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.93 0-1.31.468-2.382 1.236-3.22-.124-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23A11.51 11.51 0 0 1 12 6.803c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.12 3.176.77.838 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222v3.293c0 .322.218.694.825.576C20.565 21.796 24 17.298 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </div>
+              <div>
+                <strong>GitHub</strong>
+                <!-- Replace with your GitHub username -->
+                <p>github.com/yourusername</p>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" class="contact-card">
+              <div class="contact-card-icon">
+                <!-- LinkedIn icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <div>
+                <strong>LinkedIn</strong>
+                <!-- Replace with your LinkedIn username -->
+                <p>linkedin.com/in/yourusername</p>
+              </div>
+            </a>
+
+          </div><!-- /.contact-cards -->
+        </div><!-- /.contact-info -->
+
+
+        <!-- Contact form -->
+        <!-- The form does NOT submit anywhere by default; JavaScript shows a success message -->
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Dhruv Kumar" required />
+            <span class="form-error" id="name-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="dhruv@example.com" required />
+            <span class="form-error" id="email-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Internship Opportunity" required />
+            <span class="form-error" id="subject-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Hi Dhruv, I wanted to reach out about…" required></textarea>
+            <span class="form-error" id="message-error"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+
+          <!-- Success / error feedback shown by JS -->
+          <div class="form-feedback" id="form-feedback" aria-live="polite"></div>
+        </form>
+
+      </div><!-- /.contact-grid -->
+    </div>
+  </section>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-top">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <span class="footer-logo">DK</span>
+          <p>Dhruv Kumar — Aspiring Software Developer</p>
+        </div>
+
+        <!-- Quick links -->
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Social icons -->
+        <div class="footer-social">
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.93 0-1.31.468-2.382 1.236-3.22-.124-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23A11.51 11.51 0 0 1 12 6.803c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.12 3.176.77.838 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222v3.293c0 .322.218.694.825.576C20.565 21.796 24 17.298 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="mailto:your@email.com" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Dhruv Kumar. All rights reserved.</p>
+        <p>Built with ❤️ using HTML, CSS &amp; JavaScript</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ===================== BACK-TO-TOP BUTTON ===================== -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+
+  <!-- Link to external JavaScript (placed at the bottom so HTML loads first) -->
+  <script src="index.js"></script>
+
+</body>
+</html>
