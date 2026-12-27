@@ -26,12 +26,12 @@
    Change colours here to retheme the whole site instantly.
    ---------------------------------------------------------------- */
 :root {
-  /* Colour palette */
-  --bg-primary:    #0d0d14;   /* darkest background */
-  --bg-secondary:  #13131f;   /* card / section backgrounds */
-  --bg-card:       #1a1a2e;   /* slightly lighter cards */
-  --accent:        #7c3aed;   /* purple accent */
-  --accent-light:  #9d60f8;   /* lighter purple for hover */
+  /* Colour palette — Dark (Night) theme default */
+  --bg-primary:    #0d0d14;
+  --bg-secondary:  #13131f;
+  --bg-card:       #1a1a2e;
+  --accent:        #7c3aed;
+  --accent-light:  #9d60f8;
   --accent-glow:   rgba(124, 58, 237, 0.25);
   --text-primary:  #f1f1f1;
   --text-secondary:#a0a0b8;
@@ -39,6 +39,8 @@
   --border:        rgba(255, 255, 255, 0.07);
   --success:       #22c55e;
   --error:         #ef4444;
+  --nav-bg-scrolled: rgba(13, 13, 20, 0.95);
+  --nav-mobile-bg:   rgba(13, 13, 20, 0.98);
 
   /* Typography */
   --font:          'Inter', sans-serif;
@@ -62,7 +64,7 @@
   --space-2xl: 5rem;
 
   /* Layout */
-  --max-width: 1200px;
+  --max-width: 100%;
   --nav-height: 70px;
 
   /* Effects */
@@ -75,6 +77,64 @@
   --transition: 0.3s ease;
 }
 
+
+/* Smooth colour transitions for theme switching */
+.navbar, .skill-category, .project-card, .timeline-card,
+.contact-form, .contact-card, .fact-card, .footer,
+.about-image, .about-section, .skills-section,
+.projects-section, .education-section, .contact-section {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+
+/* ----------------------------------------------------------------
+   LIGHT (DAY) THEME
+   Applied when <body> carries the class "light".
+   ---------------------------------------------------------------- */
+body.light {
+  --bg-primary:    #f5f5fa;
+  --bg-secondary:  #eceef5;
+  --bg-card:       #ffffff;
+  --accent:        #6d28d9;
+  --accent-light:  #7c3aed;
+  --accent-glow:   rgba(109, 40, 217, 0.15);
+  --text-primary:  #111118;
+  --text-secondary:#4a4a68;
+  --text-muted:    #8080a0;
+  --border:        rgba(0, 0, 0, 0.08);
+  --nav-bg-scrolled: rgba(245, 245, 250, 0.95);
+  --nav-mobile-bg:   rgba(245, 245, 250, 0.98);
+}
+
+/* Keep gradient text readable in light mode */
+body.light .hero-name {
+  background: linear-gradient(135deg, #1a1a2e 40%, var(--accent-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+body.light .section-title {
+  background: linear-gradient(135deg, var(--text-primary) 60%, var(--accent-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Navbar scrolled state reads the variable */
+body.light .navbar.scrolled {
+  background: var(--nav-bg-scrolled);
+}
+
+/* Mobile nav panel */
+body.light .nav-links {
+  background: var(--nav-mobile-bg);
+}
+
+/* Hero blobs — subtler in light mode */
+body.light .hero-blob {
+  opacity: 0.08;
+}
 
 /* ----------------------------------------------------------------
    2. RESET & BASE
@@ -98,6 +158,7 @@ body {
   color: var(--text-primary);
   line-height: 1.7;
   overflow-x: hidden; /* prevent horizontal scroll on mobile */
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 img {
@@ -141,8 +202,8 @@ input, textarea, button {
 .container {
   width: 100%;
   max-width: var(--max-width);
-  margin-inline: auto;   /* horizontally centres the container */
-  padding-inline: var(--space-md);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 5vw, 2.5rem);
 }
 
 /* Every section gets equal vertical padding */
@@ -248,7 +309,7 @@ input, textarea, button {
 
 /* Solid background after user scrolls 50px */
 .navbar.scrolled {
-  background: rgba(13, 13, 20, 0.95);
+  background: var(--nav-bg-scrolled);
   backdrop-filter: blur(12px);
   box-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
 }
@@ -257,10 +318,11 @@ input, textarea, button {
   max-width: var(--max-width);
   height: 100%;
   margin-inline: auto;
-  padding-inline: var(--space-md);
+  padding-inline: clamp(1rem, 5vw, 2.5rem);
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--space-sm);
 }
 
 /* Logo */
@@ -342,6 +404,35 @@ input, textarea, button {
 .hamburger.open .bar:nth-child(3) {
   transform: translateY(-7px) rotate(-45deg);
 }
+
+
+/* ---- Theme toggle button ---- */
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+  flex-shrink: 0;
+}
+
+.theme-toggle:hover {
+  background: var(--accent-glow);
+  border-color: var(--accent);
+  color: var(--accent-light);
+  transform: rotate(20deg);
+}
+
+/* Show sun in dark mode, moon in light mode */
+body:not(.light) .icon-moon { display: none; }
+body:not(.light) .icon-sun  { display: block; }
+body.light       .icon-sun  { display: none; }
+body.light       .icon-moon { display: block; }
 
 
 /* ----------------------------------------------------------------
@@ -1186,13 +1277,23 @@ input, textarea, button {
     display: flex;
   }
 
+  /* Right-side controls group on mobile */
+  .nav-container {
+    gap: 0.5rem;
+  }
+
+  .theme-toggle {
+    width: 34px;
+    height: 34px;
+  }
+
   /* Mobile nav: slide down from top */
   .nav-links {
     position: fixed;
     top: var(--nav-height);
     left: 0;
     width: 100%;
-    background: rgba(13, 13, 20, 0.98);
+    background: var(--nav-mobile-bg);
     backdrop-filter: blur(16px);
     flex-direction: column;
     align-items: center;

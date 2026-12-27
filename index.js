@@ -23,6 +23,25 @@
 document.addEventListener('DOMContentLoaded', function () {
 
   /* ============================================================
+     0. THEME TOGGLE — Light (Day) / Dark (Night)
+     Reads saved preference from localStorage on load.
+     Saves the new preference whenever the button is clicked.
+     ============================================================ */
+  var themeToggle = document.getElementById('theme-toggle');
+  var body = document.body;
+
+  // Apply saved theme before anything renders (avoids flash)
+  var savedTheme = localStorage.getItem('portfolio-theme');
+  if (savedTheme === 'light') {
+    body.classList.add('light');
+  }
+
+  themeToggle.addEventListener('click', function () {
+    var isLight = body.classList.toggle('light');
+    localStorage.setItem('portfolio-theme', isLight ? 'light' : 'dark');
+  });
+
+  /* ============================================================
      1. STICKY NAVBAR
      Add a solid background to the navbar once the user scrolls
      more than 50 pixels down the page.
